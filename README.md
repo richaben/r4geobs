@@ -8,9 +8,7 @@
 [![LifeCycle](https://img.shields.io/badge/lifecycle-experimental-orange)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 <!-- badges: end -->
 
-**r4geobs** is an `R` package to use data from the Referential of flow
-obstacles (ROE) and GéObs application (*containing ROE and BDOE
-datasets*).
+**r4geobs** is an `R` package to access and process French river obstacle data (ROE and BDOE) from the GéObs application (OFB).
 
 ## Installation
 
