@@ -1,0 +1,9 @@
+pandoc: 3.8.3
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  telecharger_donnees_r4geobs: telecharger_donnees_r4geobs.html
+last_built: 2026-12-23T14:16Z
+urls:
+  reference: https://richaben.github.io/r4geobs/reference
+  article: https://richaben.github.io/r4geobs/articles
