@@ -4,3 +4,6 @@
 ^dev_history_file\.R$
 ^doc$
 ^Meta$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$

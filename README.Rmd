@@ -13,7 +13,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# r4geobs
+# r4geobs <img src="man/figures/logo.png" align="right" height="131" alt="" />
 
 <!-- badges: start -->
 [![LifeCycle](https://img.shields.io/badge/lifecycle-experimental-orange)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
