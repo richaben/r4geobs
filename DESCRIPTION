@@ -13,7 +13,7 @@ Description: Ensemble de fonctions pour utiliser les données issues de
     et Informations sur la Continuité Ecologique.
 Encoding: UTF-8
 LazyData: true
-URL: https://github.com/richaben/r4geobs
+URL: https://github.com/richaben/r4geobs, https://richaben.github.io/r4geobs/
 BugReports: https://github.com/richaben/r4geobs/issues
 RoxygenNote: 7.3.3
 Imports: 
